@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Activity Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Student Activity Tracker</h1>
+    <p>Track your daily learning activities</p>
+</header>
+
+<nav>
+    <button onclick="showSection('home')">Home</button>
+    <button onclick="showSection('activities')">Activities</button>
+</nav>
+
+<section id="home" class="section active">
+    <h2>Welcome</h2>
+    <p>This application helps students track their learning activities and progress.</p>
+</section>
+
+<section id="activities" class="section">
+
+    <h2>Activity List</h2>
+
+    <div id="activityList"></div>
+
+    <div class="progress">
+        <h3 id="progressText">Progress: 0 out of 0 completed</h3>
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
